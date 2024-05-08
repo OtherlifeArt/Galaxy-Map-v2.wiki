@@ -1,4 +1,4 @@
-Here is explained the way of edit and complete the DB 
+Here is explained the way of editing and complete the DB 
 
 ## Tabs significations
 
